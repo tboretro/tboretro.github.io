@@ -31,4 +31,4 @@ MLC Manufacturer: Hynix
 
 ## {{ site.data.section_headers.sections.links }}
 
-[Wikipedia](https://en.wikipedia.org/wiki/Wii_U)32
+[Wikipedia](https://en.wikipedia.org/wiki/Wii_U)
