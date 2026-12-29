@@ -34,7 +34,7 @@ MLC Manufacturer: Samsung
 ## {{ site.data.section_headers.sections.modern_additions }}
 
 * Added 1TB SSD on USB
-* Installed Aroma Beta 24 custom firmware
+* Installed Aroma Beta 27 custom firmware
 
 ## {{ site.data.section_headers.sections.links }}
 
